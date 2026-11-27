@@ -134,7 +134,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-of
  .rules{grid-column:1}
  body{font-size:15px}
  .big{display:none}.top{grid-template-columns:minmax(0,1fr);margin-bottom:16px}.ttl{font-size:18px}
- .nums button b{font-size:18px}.nums button small{font-size:10px}.nums button{padding:4px 2px;min-height:44px}
+ .nums{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.nums .lab,.nums .nav2{grid-column:1/-1}
+ .nums button b{font-size:17px}.nums button small{font-size:10px;text-align:center;white-space:nowrap}.nums button{padding:6px 0;min-height:50px;min-width:0;border-radius:8px}
  .segs button{height:22px;font-size:0}
  .q{font-size:15px;margin-bottom:12px}
  .grow{display:flex;flex-wrap:wrap;gap:5px;align-items:stretch}.grow .rn{flex:0 0 100%;justify-content:start;display:block;font-size:12px;margin:4px 0 -2px}
